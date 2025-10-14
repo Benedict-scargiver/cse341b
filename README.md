@@ -21,7 +21,7 @@ A RESTful API for managing books and authors, built with Node.js, Express, and M
 1. Clone the repository:
 ```bash
 git clone <repository-url>
-cd nengi-cse341-project
+cd https://github.com/benedict-nwanze/cse341-project
 ```
 
 2. Install dependencies:

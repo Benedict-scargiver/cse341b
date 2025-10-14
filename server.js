@@ -76,6 +76,8 @@ const authorRoutes = require('./routes/authors');
 const contactRoutes = require('./routes/contacts');
 const authRoutes = require('./routes/auth');
 
+app.use('/', require('./routes/index'));
+
 app.use('/api/books', bookRoutes);
 app.use('/api/authors', authorRoutes);
 app.use('/api/contacts', contactRoutes);

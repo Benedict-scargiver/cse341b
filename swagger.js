@@ -11,7 +11,7 @@ const options = {
     },
     servers: [
       {
-        url: 'https://nengi-cse341-project.onrender.com', // Replace with your actual Render URL
+        url: http//localhost:3000/// Replace with your actual Render URL
       },
     ],
   },
